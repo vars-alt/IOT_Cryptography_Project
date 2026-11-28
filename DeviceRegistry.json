@@ -1,0 +1,232 @@
+{
+  "abi": [
+    {
+      "inputs": [],
+      "stateMutability": "nonpayable",
+      "type": "constructor"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "bytes8",
+          "name": "deviceId",
+          "type": "bytes8"
+        },
+        {
+          "indexed": false,
+          "internalType": "bytes32",
+          "name": "newX25519PublicKey",
+          "type": "bytes32"
+        }
+      ],
+      "name": "DeviceKeyUpdated",
+      "type": "event"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "bytes8",
+          "name": "deviceId",
+          "type": "bytes8"
+        },
+        {
+          "indexed": false,
+          "internalType": "bytes32",
+          "name": "x25519PublicKey",
+          "type": "bytes32"
+        },
+        {
+          "indexed": false,
+          "internalType": "bytes32",
+          "name": "ed25519PublicKey",
+          "type": "bytes32"
+        }
+      ],
+      "name": "DeviceRegistered",
+      "type": "event"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "bytes8",
+          "name": "deviceId",
+          "type": "bytes8"
+        }
+      ],
+      "name": "DeviceRevoked",
+      "type": "event"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes8",
+          "name": "deviceId",
+          "type": "bytes8"
+        }
+      ],
+      "name": "getDevice",
+      "outputs": [
+        {
+          "components": [
+            {
+              "internalType": "bytes32",
+              "name": "x25519PublicKey",
+              "type": "bytes32"
+            },
+            {
+              "internalType": "bytes32",
+              "name": "ed25519PublicKey",
+              "type": "bytes32"
+            },
+            {
+              "internalType": "bool",
+              "name": "revoked",
+              "type": "bool"
+            },
+            {
+              "internalType": "bool",
+              "name": "registered",
+              "type": "bool"
+            }
+          ],
+          "internalType": "struct DeviceRegistry.Device",
+          "name": "",
+          "type": "tuple"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes8",
+          "name": "deviceId",
+          "type": "bytes8"
+        }
+      ],
+      "name": "getEd25519PublicKey",
+      "outputs": [
+        {
+          "internalType": "bytes32",
+          "name": "",
+          "type": "bytes32"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes8",
+          "name": "deviceId",
+          "type": "bytes8"
+        }
+      ],
+      "name": "getX25519PublicKey",
+      "outputs": [
+        {
+          "internalType": "bytes32",
+          "name": "",
+          "type": "bytes32"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes8",
+          "name": "deviceId",
+          "type": "bytes8"
+        }
+      ],
+      "name": "isRevoked",
+      "outputs": [
+        {
+          "internalType": "bool",
+          "name": "",
+          "type": "bool"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "owner",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes8",
+          "name": "deviceId",
+          "type": "bytes8"
+        },
+        {
+          "internalType": "bytes32",
+          "name": "x25519PublicKey",
+          "type": "bytes32"
+        },
+        {
+          "internalType": "bytes32",
+          "name": "ed25519PublicKey",
+          "type": "bytes32"
+        }
+      ],
+      "name": "registerDevice",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes8",
+          "name": "deviceId",
+          "type": "bytes8"
+        }
+      ],
+      "name": "revokeDevice",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes8",
+          "name": "deviceId",
+          "type": "bytes8"
+        },
+        {
+          "internalType": "bytes32",
+          "name": "newX25519PublicKey",
+          "type": "bytes32"
+        }
+      ],
+      "name": "updateX25519PublicKey",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ],
+  "address": "0x109f9A6201fb223AF72083f48bcA8fF439cA3723"
+}
